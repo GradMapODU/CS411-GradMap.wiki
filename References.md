@@ -7,10 +7,10 @@
 This page tracks the sources and resources used in Labs 1 and 2 for the GradMap project.
 
 CognitoForms. CognitoForms,  
-https://static.cognitoforms.com/content/support/assets/images/basicadmissionsapplicationworkflow-0f52033c-6cfe-42af-84b7-f27227f9aa36-dc49634-1500x650.png. Accessed 29 Sept. 2025.
+https://static.cognitoforms.com/content/support/assets/images/basicadmissionsapplicationworkflow-0f52033c-6cfe-42af-84b7f27227f9aa36-dc49634-1500x650.png. Accessed 29 Sept. 2025.
 
 Coursedog. “Academic Scheduling Software.” Coursedog,  
-https://www.coursedog.com/ppc/d-scheduling---1cta?utm_source=bing&utm_medium=cpc&utm_campaign=NA%2BNonBranded%2BBing&utm_agid=1349103273937169&utm_term=university+scheduling+software&matchtype=p&creative=&device=c&placement=. Accessed 29 Sept. 2025.
+https://www.coursedog.com/ppc/d-scheduling---1ctautm_source=bing&utm_medium=cpc&utm_campaign=NA%2BNonBranded%2BBing&utm_agid=1349103273937169&utm_term=university+scheduling+sotware&matchtype=p&creative=&device=c&placement=. Accessed 29 Sept. 2025.
 
 “Common Issues with Degree Works Audits (and How to Fix Them).” David Kent Consulting, 26 Sept. 2025,  
 https://davidkentconsulting.com/blog/common-issues-with-degree-works-audits-explained/. Accessed 06 Oct. 2025.
