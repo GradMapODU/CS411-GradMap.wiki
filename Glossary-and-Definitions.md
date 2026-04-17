@@ -1,6 +1,6 @@
 # Glossary & Definitions
 
-**Author(s): Daniella Brandt**
+**Author: Daniella Brandt**
 
 ## Glossary
 
