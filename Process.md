@@ -6,8 +6,8 @@ This page outlines the core processes and workflows that the different users (St
 
 -Account Registration:
 
-Primary user: Unregistered User
-/Description: The process of creating a new account to access GradMap
+Primary user: Unregistered User\
+Description: The process of creating a new account to access GradMap
 * **Step 1:** The user navigates to the GradMap landing page and clicks Sign Up
 * **Step 2:** The user selects their role
 * **Step 3:** The user fills out the registration form with their details (Name, Username, Password)
@@ -16,8 +16,8 @@ Primary user: Unregistered User
 
 -Login:
 
-Primary User: All Registered Users
-/Description: The authentication process to securely access the application.
+Primary User: All Registered Users\
+Description: The authentication process to securely access the application.
 * **Step 1:** The user navigates to the GradMap login page.
 * **Step 2:** The user enters their registered Username and Password
 * **Step 3:** The system authenticates the credentials.
@@ -25,8 +25,8 @@ Primary User: All Registered Users
 
 -Create Degree Plan/Schedule Generation
 
-Primary User: Student
-/Description: The process of mapping out the required courses for a specific major over the student's academic career
+Primary User: Student\
+Description: The process of mapping out the required courses for a specific major over the student's academic career
 * **Step 1:** From the student dashboard, the user selects the Degree Plan dashboard
 * **Step 2:** The student inputs their availability for the week
 * **Step 3:** The system generates a plan that is based on prerequisites, student availability, and course times.
@@ -35,16 +35,16 @@ Primary User: Student
 
 -Track Progress
 
-Primary User: Student
-/Description: Viewing academic progress toward graduation
+Primary User: Student\
+Description: Viewing academic progress toward graduation
 * **Step 1:** The student navigates to the My Progress part of the student dashboard
 * **Step 2:** The system displays a visual breakdown of completed credits versus total required credits(Progress bar)
 * **Step 3:** The system automatically flags any missing requirements or bottlenecks preventing graduation.
 
 -Advisor Review
 
-Primary User: Advisor
-/Description: The process by which an advisor reviews, comments on, and approves a student's academic plan
+Primary User: Advisor\
+Description: The process by which an advisor reviews, comments on, and approves a student's academic plan
 * **Step 1:** The advisor logs in and is taken to the Advisor Dashboard
 * **Step 2:** The advisor views a list of assigned students, with indicators for those who have recently sent them a generated semester schedule.
 * **Step 3:** The advisor selects a student to view their current Degree Plan and progress.
@@ -53,8 +53,8 @@ Primary User: Advisor
 
 -Admin Managing Courses
 
-Primary User: Admin
-/Description: Maintaining the accuracy and availability of the university course catalog with GradMap
+Primary User: Admin\
+Description: Maintaining the accuracy and availability of the university course catalog with GradMap
 * **Step 1:** The admin logs in and navigates to the Course Catalog console.
 * **Step 2:** The admin chooses to either add a new course, edit an existing course, or deactivate a course.
 * **Step 3:** To edit or add a course, the admin updates fields such as Course ID, Title, Credits, Hours, Prerequities, and Terms Offered.
