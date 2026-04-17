@@ -1,6 +1,6 @@
 **Author:** Brice Bounds
 
-GradMap: Process Workflows
+****GradMap: Process Workflows****
 
 This page outlines the core processes and workflows that the different users (Students, Advisors, and Admins) will engage with while using GradMap. These step-by-step flows describe how users interact with the system to achieve their goals
 
