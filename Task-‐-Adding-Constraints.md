@@ -1,0 +1,13 @@
+**Author:** Matthew Haydon
+
+# Task - Adding Constraints
+
+This page describes how a student can add constraint blocks to their weekly schedule for a semester.
+
+1. As a student, access the Student Menu and enter the My Availability page.
+2. Add a title, such as Work, for the block in the Constraint Blocks section.
+3. Select the day of the week from the dropdown list in the Constraint Blocks section.
+4. Use the dropdown lists following the day of the week to select the span of time the constraint block will cover. For example, if you work on Monday from 2:00 PM until 7:00 PM, you would select those two times from the dropdown lists.
+5. With the final dropdown list, you can select whether the constraint is for a single instance or if the constraint will occur weekly.
+6. Once you have filled in the information for the constraint block, click the Add Block button.
+7. Repeat steps 2 through 6 for each day of the week to fill out your weekly constraints.
