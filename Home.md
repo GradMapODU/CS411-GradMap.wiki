@@ -10,3 +10,9 @@ GradMap will utilize course and student data provided by the university to help 
 Figure
 
 ## Table of Contents
+
+- [Glossary nd Definitions]
+- [Interfaces]
+- [Process]
+- [Tasks]
+- [References]
