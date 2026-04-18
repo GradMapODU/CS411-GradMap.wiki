@@ -11,7 +11,7 @@ Figure
 
 ## Table of Contents
 
-- [[Glossary nd Definitions]]
+- [[Glossary and Definitions]]
 - [[Interfaces]]
 - [[Process]]
 - [[Tasks]]
