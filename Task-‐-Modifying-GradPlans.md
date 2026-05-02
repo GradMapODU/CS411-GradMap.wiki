@@ -2,6 +2,8 @@
 
 # Task - Modifying GradPlans
 
+GradPlans are not always perfect, so a student should be able to modify and customize a GradPlan as necessary.
+
 This page describes how a student would edit a GradPlan in GradMap.
 
 1. As a student, access the Student Menu and enter the GradPlan page.
