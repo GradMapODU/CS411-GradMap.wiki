@@ -11,4 +11,4 @@ This page describes the process of logging into GradMap.
 3. Once the two blank fields are filled out, click the Sign In button to enter the GradMap application.
 
 The features are displayed here:
-<img width="1000" height="600" alt="Screenshot 2026-05-02 at 4 33 42 PM" src="https://github.com/user-attachments/assets/367cb5cd-8f28-4f3c-bf8d-cec857bc42b2" />
+<img width="1440" height="810" alt="Login Page Screenshot" src="https://github.com/user-attachments/assets/17cf758e-ad99-4edc-b84f-6d089d408afa" />
