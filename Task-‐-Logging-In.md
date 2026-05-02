@@ -2,6 +2,8 @@
 
 # Task - Logging In
 
+All users must login to GradMap to access any of the features provided by the application.
+
 This page describes the process of logging into GradMap.
 
 1. If you have already created an account, go to the login page.
