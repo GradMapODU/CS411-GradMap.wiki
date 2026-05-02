@@ -2,6 +2,8 @@
 
 # Task - Adjusting Availability
 
+Availability refers to the times throughout a day a student will be available to work on course work.
+
 This page describes how a student can adjust their weekly availability for a semester.
 
 1. As a student, access the Student Menu and enter the My Availability page.
