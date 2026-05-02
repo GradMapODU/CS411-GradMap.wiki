@@ -24,12 +24,12 @@ Description: The authentication process to securely access the application.
 * **Step 1:** The user navigates to the GradMap login page.
 * **Step 2:** The user enters their registered Username and Password
 
-<img width="1440" height="806" alt="Screenshot 2026-05-02 at 4 44 10 PM" src="https://github.com/user-attachments/assets/b0417baa-8cbc-4ca0-889b-261d4f90cdcf" />
+<img width="100" height="600" alt="Screenshot 2026-05-02 at 4 44 10 PM" src="https://github.com/user-attachments/assets/b0417baa-8cbc-4ca0-889b-261d4f90cdcf" />
 
 * **Step 3:** The system authenticates the credentials.
 * **Step 4:** Upon successful authentication, the system routes the user to their respective role-based dashboard.
 
-<img width="1440" height="804" alt="Screenshot 2026-05-02 at 4 45 34 PM" src="https://github.com/user-attachments/assets/7f860491-9612-4301-be06-e52bc51dad4a" />
+<img width="1000" height="600" alt="Screenshot 2026-05-02 at 4 45 34 PM" src="https://github.com/user-attachments/assets/7f860491-9612-4301-be06-e52bc51dad4a" />
 
 
 **-Create Degree Plan/Schedule Generation**
@@ -39,12 +39,12 @@ Description: The process of mapping out the required courses for a specific majo
 * **Step 1:** From the student dashboard, the user selects the Degree Plan dashboard
 * **Step 2:** The student inputs their availability for the week
 
-<img width="1440" height="804" alt="Screenshot 2026-05-02 at 4 48 52 PM" src="https://github.com/user-attachments/assets/8634c625-ff54-49a0-aeaf-0b69f138d7f3" />
+<img width="1000" height="600" alt="Screenshot 2026-05-02 at 4 48 52 PM" src="https://github.com/user-attachments/assets/8634c625-ff54-49a0-aeaf-0b69f138d7f3" />
 
 * **Step 3:** The system generates a plan that is based on prerequisites, student availability, and course times.
 * **Step 4:** The student then sends that generated plan to their linked advisor
 
-<img width="1440" height="804" alt="Screenshot 2026-05-02 at 4 49 54 PM" src="https://github.com/user-attachments/assets/b96d7a76-c9c4-4616-a862-a4b21c735301" />
+<img width="1000" height="600" alt="Screenshot 2026-05-02 at 4 49 54 PM" src="https://github.com/user-attachments/assets/b96d7a76-c9c4-4616-a862-a4b21c735301" />
 
 * **Step 5:** The student then awaits their advisor to either approve of this plan to sign up for the courses, or needs to revise it according to the advisor's notes.
 
@@ -56,7 +56,7 @@ Description: Viewing academic progress toward graduation
 * **Step 2:** The system displays a visual breakdown of completed credits versus total required credits(Progress bar)
 * **Step 3:** The system automatically flags any missing requirements or bottlenecks preventing graduation.
 
-<img width="1440" height="804" alt="Screenshot 2026-05-02 at 4 45 34 PM" src="https://github.com/user-attachments/assets/7bde9c04-3ec7-4cf2-b23d-71a73f13ccbb" />
+<img width="1000" height="600" alt="Screenshot 2026-05-02 at 4 45 34 PM" src="https://github.com/user-attachments/assets/7bde9c04-3ec7-4cf2-b23d-71a73f13ccbb" />
 
 
 **-Advisor Review**
@@ -69,7 +69,7 @@ Description: The process by which an advisor reviews, comments on, and approves 
 * **Step 4:** The advisor reviews the generated schedule and follows prerequisite compliance and feasibility.
 * **Step 5:** The advisor will then either approve the plan or leave feedback on how to fix the plan for the student to send back to them.
 
-<img width="1440" height="803" alt="Screenshot 2026-05-02 at 4 52 09 PM" src="https://github.com/user-attachments/assets/0da2f212-78dd-4343-9468-2cfc15b024fa" />
+<img width="1000" height="600" alt="Screenshot 2026-05-02 at 4 52 09 PM" src="https://github.com/user-attachments/assets/0da2f212-78dd-4343-9468-2cfc15b024fa" />
 
 **-Admin Managing Courses**
 
