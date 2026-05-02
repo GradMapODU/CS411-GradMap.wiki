@@ -2,6 +2,8 @@
 
 # Task - Adding Constraints
 
+Constraint blocks are used to allow a student to block certain times from their weekly course schedule based on things outside of school, such as work.
+
 This page describes how a student can add constraint blocks to their weekly schedule for a semester.
 
 1. As a student, access the Student Menu and enter the My Availability page.
