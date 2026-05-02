@@ -14,7 +14,7 @@ Description: The process of creating a new account to access GradMap
 * **Step 4:** The user submits the form
 * **Step 5:** The user has successfully registered and can then go back to the login page
 
-<img width="1440" height="811" alt="Screenshot 2026-05-02 at 4 33 42 PM" src="https://github.com/user-attachments/assets/367cb5cd-8f28-4f3c-bf8d-cec857bc42b2" />
+<img width="250" height="250" alt="Screenshot 2026-05-02 at 4 33 42 PM" src="https://github.com/user-attachments/assets/367cb5cd-8f28-4f3c-bf8d-cec857bc42b2" />
 
 
 **-Login:**
