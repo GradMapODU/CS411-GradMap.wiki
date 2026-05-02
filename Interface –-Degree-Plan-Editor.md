@@ -7,4 +7,5 @@ This page describes the interface where students build and modify their degree p
 - **Page Elements:** Timeline or semester grid, bulk course placement, requirement summary, and validation messages for prerequisites or credit limits.
 - **Navigation:** Accessed via menu while logged in as a student user.
 
-_detailed layout and screenshots will be added in Lab 4._
+
+<img width="1060" height="2696" alt="GradPlans" src="https://github.com/user-attachments/assets/b2bb8569-b218-4244-a1dd-5b1d8c8fbcb4" />
