@@ -2,6 +2,8 @@
 
 # Task - Generating GradPlan
 
+GradPlans are automatically generated course plans that students are able to generate each semester.
+
 This page describes how a student would generate a GradPlan in GradMap.
 
 1. As a student, access the Student Menu and enter the GradPlan page.
