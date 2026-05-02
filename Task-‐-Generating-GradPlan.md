@@ -14,4 +14,4 @@ This page describes how a student would generate a GradPlan in GradMap.
 
 <img width="1000" height="600" alt="Schedule Generation Screenshot" src="https://github.com/user-attachments/assets/83fd816f-c41c-49fb-a2f6-4d40aa62b150" />
 
-3. After selecting a term, GradMap will automatically create a schedule for the selected course term.
+3. After selecting a term, the student will click the Generate Schedule button and GradMap will automatically create a schedule for the selected course term. The generated plan will appear in the Current Plans section.
