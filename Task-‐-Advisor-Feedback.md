@@ -2,6 +2,8 @@
 
 # Task - Advisor Feedback
 
+Advisors must be able to inform a student if their proposed schedule does not work and suggest ways for them to fix their schedules.
+
 This page describes the process for an advisor to send feedback to a student about their GradPlan.
 
 1. As an advisor, select a submitted GradPlan from one of your assigned students in the Submitted Schedules section of the landing page.
