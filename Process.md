@@ -24,7 +24,7 @@ Description: The authentication process to securely access the application.
 * **Step 1:** The user navigates to the GradMap login page.
 * **Step 2:** The user enters their registered Username and Password
 
-<img width="100" height="600" alt="Screenshot 2026-05-02 at 4 44 10 PM" src="https://github.com/user-attachments/assets/b0417baa-8cbc-4ca0-889b-261d4f90cdcf" />
+<img width="1000" height="600" alt="Screenshot 2026-05-02 at 4 44 10 PM" src="https://github.com/user-attachments/assets/b0417baa-8cbc-4ca0-889b-261d4f90cdcf" />
 
 * **Step 3:** The system authenticates the credentials.
 * **Step 4:** Upon successful authentication, the system routes the user to their respective role-based dashboard.
